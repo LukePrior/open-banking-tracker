@@ -13,6 +13,9 @@ r = requests.get(
 
 available_brands = r.json()
 
+for brand in available_brands['data']:
+    brand.pop('logoUri', None)
+
 raw_file = open("brands/raw.json", "w")
 json.dump(available_brands, raw_file, indent = 4)
 raw_file.close()
@@ -32,7 +35,6 @@ for brand in available_brands:
         if 'interimId' in brand:
             brands[brandId]['interimId'] = brand['interimId']
         brands[brandId]['brandName'] = brand['brandName']
-        brands[brandId]['logoUri'] = brand['logoUri']
         brands[brandId]['publicBaseUri'] = brand['publicBaseUri']
         brands[brandId]['lastUpdated'] = brand['lastUpdated']
         if 'abn' in brand:
