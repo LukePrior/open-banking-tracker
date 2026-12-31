@@ -1,11 +1,11 @@
 {
     "data": {
-        "brand": "Judo",
+        "brand": "Judo Bank",
         "description": "Need a facility that provides a source of funds to draw as needed? Our Judo Bank line of credit can assist in managing the cash flow of your business. We can assist to meet your working capital needs by allowing drawings and repayments to match your cashflow.",
-        "isTailored": false,
-        "lastUpdated": "2024-03-01T05:17:36.642316Z",
+        "isTailored": true,
+        "lastUpdated": "2026-11-30T21:44:28.023585Z",
         "name": "Judo Line of Credit",
-        "productCategory": "OVERDRAFTS",
+        "productCategory": "BUSINESS_LOANS",
         "productId": "b716f687-d420-43cc-827b-e2b64a4313d6",
         "additionalInformation": {
             "overviewUri": "https://www.judo.bank/",
@@ -27,16 +27,16 @@
         "bundles": [],
         "constraints": [
             {
-                "constraintType": "MAX_LIMIT",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": "20000000.00"
-            },
-            {
                 "constraintType": "MIN_LIMIT",
-                "additionalInfo": "",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": "250000.00"
+            },
+            {
+                "constraintType": "MAX_LIMIT",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "20000000.00"
             }
         ],
         "depositRates": [],
@@ -45,7 +45,7 @@
                 "eligibilityType": "BUSINESS",
                 "additionalInfo": "Domicile - your business must be registered in Australia",
                 "additionalInfoUri": null,
-                "additionalValue": ""
+                "additionalValue": null
             }
         ],
         "features": [
@@ -63,7 +63,7 @@
             },
             {
                 "featureType": "OTHER",
-                "additionalInfo": "Security includes trading assets of your business and property.",
+                "additionalInfo": "12 month terms, reviewed annually.",
                 "additionalInfoUri": null,
                 "additionalValue": null
             },
@@ -75,7 +75,7 @@
             },
             {
                 "featureType": "OTHER",
-                "additionalInfo": "12 month terms, reviewed annually.",
+                "additionalInfo": "Security includes trading assets of your business and property.",
                 "additionalInfoUri": null,
                 "additionalValue": null
             }
@@ -84,14 +84,28 @@
         "lendingRates": [
             {
                 "lendingRateType": "PENALTY",
-                "rate": "0.0400000000000000",
+                "rate": "0.04",
                 "additionalInfo": "Default Rate Margin",
+                "additionalInfoUri": "https://www.judo.bank/judo-business-lending-rates",
+                "additionalValue": "Judo's default rate margin is applied on top of the customer interest rate when an event of default has occurred, as per the Judo Business Loan Terms and Conditions.",
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "comparisonRate": null,
+                "interestPaymentDue": "IN_ARREARS",
+                "loanPurpose": null,
+                "repaymentType": null,
+                "tiers": []
+            },
+            {
+                "lendingRateType": "VARIABLE",
+                "rate": "0.0548",
+                "additionalInfo": "The Judo Market Base Rate is Judo's baseline business lending variable rate. A bespoke customer margin is added to this rate to determine a customers all-up lending rate. The customer margin will be determined as part of the loan application process.",
                 "additionalInfoUri": "https://www.judo.bank/judo-business-lending-rates",
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "comparisonRate": null,
-                "interestPaymentDue": null,
+                "interestPaymentDue": "IN_ARREARS",
                 "loanPurpose": null,
                 "repaymentType": null,
                 "tiers": []

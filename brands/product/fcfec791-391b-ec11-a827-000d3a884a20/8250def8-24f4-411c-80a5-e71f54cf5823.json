@@ -3,7 +3,7 @@
         "brand": "Unloan",
         "description": "Unloan's home loan offer",
         "isTailored": false,
-        "lastUpdated": "2024-05-01T00:03:55.370064Z",
+        "lastUpdated": "2026-12-14T07:07:20.235768Z",
         "name": "Unloan Home Loan",
         "productCategory": "RESIDENTIAL_MORTGAGES",
         "productId": "8250def8-24f4-411c-80a5-e71f54cf5823",
@@ -20,7 +20,7 @@
             "additionalBundleUris": null
         },
         "applicationUri": "https://app.unloan.com.au/",
-        "brandName": "Unloan",
+        "brandName": "Unloan Prod",
         "cardArt": [],
         "effectiveFrom": "2022-05-16T14:00:00Z",
         "effectiveTo": null,
@@ -31,13 +31,19 @@
                 "additionalInfo": "For an Unloan Variable Home Loan, there is a minimum loan amount of $10,000 for new loans.",
                 "additionalInfoUri": "https://www.unloan.com.au",
                 "additionalValue": "10000.00"
+            },
+            {
+                "constraintType": "MAX_LIMIT",
+                "additionalInfo": "The maximum loan amount is generally $10,000,000 for loans with a Loan to Valuation Ratio (LVR) less than 80%.  Where the circumstances of the loan create an increased risk and Lender's Mortgage Insurance is applied, such as for certain property types, properties in certain postcodes, or where the loan's LVR is more than 80.1%, the maximum loan amount is $3,000,000.",
+                "additionalInfoUri": "https://www.unloan.com.au",
+                "additionalValue": "10000000.00"
             }
         ],
         "depositRates": [],
         "eligibility": [
             {
-                "eligibilityType": "NATURAL_PERSON",
-                "additionalInfo": "Individuals",
+                "eligibilityType": "OTHER",
+                "additionalInfo": "Applications for home loans are subject to the Unloan\u2019s standard credit approval process",
                 "additionalInfoUri": null,
                 "additionalValue": null
             },
@@ -48,8 +54,20 @@
                 "additionalValue": "18"
             },
             {
+                "eligibilityType": "NATURAL_PERSON",
+                "additionalInfo": "Individuals",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
                 "eligibilityType": "OTHER",
-                "additionalInfo": "Applications for home loans are subject to the Unloan\u2019s standard credit approval process",
+                "additionalInfo": "Unacceptable Loan Purposes: This loan cannot be used for business purposes.  Cash out and debt consolidation are not acceptable for purchase applications.",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "eligibilityType": "OTHER",
+                "additionalInfo": "Acceptable Loan Purposes: This loan can be used for the purposes of refinancing your existing owner occupied and investment home loan, purchasing a home, debt consolidation and other personal needs, subject to meeting eligibility criteria and Unloan Terms and Conditions.",
                 "additionalInfoUri": null,
                 "additionalValue": null
             },
@@ -57,42 +75,30 @@
                 "eligibilityType": "OTHER",
                 "additionalInfo": "The following are examples of ineligible security types: A registered second mortgage over residential property; Properties on Norfolk Island; Properties that are under construction; Properties that are \u2018Off the Plan\u2019; Transportable, relocatable or mobile homes; Commercial property; 5 or more dwellings within one development per application; Cash deposit.",
                 "additionalInfoUri": null,
-                "additionalValue": ""
-            },
-            {
-                "eligibilityType": "OTHER",
-                "additionalInfo": "Acceptable Loan Purposes: This loan can be used for the purposes of refinancing your existing owner occupied and investment home loan, purchasing a home, debt consolidation and other personal needs, subject to meeting eligibility criteria and Unloan Terms and Conditions.",
-                "additionalInfoUri": null,
-                "additionalValue": ""
-            },
-            {
-                "eligibilityType": "OTHER",
-                "additionalInfo": "Unacceptable Loan Purposes: This loan cannot be used for business purposes.  Cash out and debt consolidation are not acceptable for purchase applications.",
-                "additionalInfoUri": null,
-                "additionalValue": ""
+                "additionalValue": null
             }
         ],
         "features": [
             {
-                "featureType": "REDRAW",
-                "additionalInfo": "Access any additional repayments that you\u2019ve made ahead of your loan schedule at any time. No fees apply.",
-                "additionalInfoUri": "https://www.unloan.com.au",
-                "additionalValue": "Unlimited Redraw"
-            },
-            {
-                "featureType": "OTHER",
-                "additionalInfo": "Make additional payments into the loan at any time to save even more on interest. No fees apply.",
-                "additionalInfoUri": "https://www.unloan.com.au",
-                "additionalValue": "Unlimited Overpayments"
-            },
-            {
                 "featureType": "DIGITAL_BANKING",
                 "additionalInfo": "Securely view, manage, and change your loan right from your fingertips.",
                 "additionalInfoUri": null,
-                "additionalValue": "Unloan Web App"
+                "additionalValue": null
             },
             {
-                "featureType": "OTHER",
+                "featureType": "REDRAW",
+                "additionalInfo": "Access any additional repayments that you\u2019ve made ahead of your loan schedule at any time. No fees apply.",
+                "additionalInfoUri": "https://www.unloan.com.au",
+                "additionalValue": null
+            },
+            {
+                "featureType": "EXTRA_REPAYMENTS",
+                "additionalInfo": "Make additional payments into the loan at any time to save even more on interest. No fees apply.",
+                "additionalInfoUri": "https://www.unloan.com.au",
+                "additionalValue": null
+            },
+            {
+                "featureType": "LOYALTY_PROGRAM",
                 "additionalInfo": "Every year, receive an additional 0.01% p.a. discount on your loan. Up to 0.30% p.a.",
                 "additionalInfoUri": "https://www.unloan.com.au/home-loan",
                 "additionalValue": "Loyalty Discount"
@@ -108,31 +114,171 @@
         "lendingRates": [
             {
                 "lendingRateType": "VARIABLE",
-                "rate": "0.0629000000000000",
+                "rate": "0.0669",
                 "additionalInfo": "Visit our website",
                 "additionalInfoUri": "https://www.unloan.com.au",
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
-                "comparisonRate": "0.0620000000000000",
-                "interestPaymentDue": "IN_ARREARS",
-                "loanPurpose": "INVESTMENT",
-                "repaymentType": "PRINCIPAL_AND_INTEREST",
-                "tiers": []
-            },
-            {
-                "lendingRateType": "VARIABLE",
-                "rate": "0.0599000000000000",
-                "additionalInfo": "Visit our website",
-                "additionalInfoUri": "https://www.unloan.com.au",
-                "additionalValue": null,
-                "applicationFrequency": "P1M",
-                "calculationFrequency": "P1D",
-                "comparisonRate": "0.0590000000000000",
+                "comparisonRate": "0.0662",
                 "interestPaymentDue": "IN_ARREARS",
                 "loanPurpose": "OWNER_OCCUPIED",
                 "repaymentType": "PRINCIPAL_AND_INTEREST",
-                "tiers": []
+                "tiers": [
+                    {
+                        "minimumValue": 0.8001,
+                        "name": "LVR",
+                        "unitOfMeasure": "PERCENT",
+                        "additionalInfo": null,
+                        "additionalInfoUri": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "For home loans with existing lending at 'Loan to Valuation Ratio' of 80.01%-90%",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 0.9,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
+            },
+            {
+                "lendingRateType": "VARIABLE",
+                "rate": "0.0689",
+                "additionalInfo": "For home loans with new lending at 'Loan to Valuation Ratio' of 80.01% to 90%",
+                "additionalInfoUri": null,
+                "additionalValue": null,
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "comparisonRate": "0.0682",
+                "interestPaymentDue": "IN_ARREARS",
+                "loanPurpose": "OWNER_OCCUPIED",
+                "repaymentType": "PRINCIPAL_AND_INTEREST",
+                "tiers": [
+                    {
+                        "minimumValue": 0.8001,
+                        "name": "LVR",
+                        "unitOfMeasure": "PERCENT",
+                        "additionalInfo": null,
+                        "additionalInfoUri": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "For home loans with new lending at 'Loan to Valuation Ratio' of 80.01%-90%",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 0.9,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
+            },
+            {
+                "lendingRateType": "VARIABLE",
+                "rate": "0.0639",
+                "additionalInfo": "Visit our website",
+                "additionalInfoUri": "https://www.unloan.com.au",
+                "additionalValue": null,
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "comparisonRate": "0.0632",
+                "interestPaymentDue": "IN_ARREARS",
+                "loanPurpose": "OWNER_OCCUPIED",
+                "repaymentType": "PRINCIPAL_AND_INTEREST",
+                "tiers": [
+                    {
+                        "minimumValue": 0,
+                        "name": "LVR",
+                        "unitOfMeasure": "PERCENT",
+                        "additionalInfo": null,
+                        "additionalInfoUri": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "For home loans at 'Loan to Valuation Ratio' of <=80%",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 0.8,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
+            },
+            {
+                "lendingRateType": "VARIABLE",
+                "rate": "0.0684",
+                "additionalInfo": "Visit our website",
+                "additionalInfoUri": "https://www.unloan.com.au",
+                "additionalValue": null,
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "comparisonRate": "0.0677",
+                "interestPaymentDue": "IN_ARREARS",
+                "loanPurpose": "INVESTMENT",
+                "repaymentType": "PRINCIPAL_AND_INTEREST",
+                "tiers": [
+                    {
+                        "minimumValue": 0.8001,
+                        "name": "LVR",
+                        "unitOfMeasure": "PERCENT",
+                        "additionalInfo": null,
+                        "additionalInfoUri": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "For home loans with existing lending at 'Loan to Valuation Ratio' of 80.01%-90%",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 0.9,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
+            },
+            {
+                "lendingRateType": "VARIABLE",
+                "rate": "0.0704",
+                "additionalInfo": "For home loans with new lending at 'Loan to Valuation Ratio' of 80.01%-90%",
+                "additionalInfoUri": null,
+                "additionalValue": null,
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "comparisonRate": "0.0697",
+                "interestPaymentDue": "IN_ARREARS",
+                "loanPurpose": "INVESTMENT",
+                "repaymentType": "PRINCIPAL_AND_INTEREST",
+                "tiers": [
+                    {
+                        "minimumValue": 0.8001,
+                        "name": "LVR",
+                        "unitOfMeasure": "PERCENT",
+                        "additionalInfo": null,
+                        "additionalInfoUri": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "For home loans with new lending at 'Loan to Valuation Ratio' of 80.01%-90%",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 0.9,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
+            },
+            {
+                "lendingRateType": "VARIABLE",
+                "rate": "0.0654",
+                "additionalInfo": "Visit our website",
+                "additionalInfoUri": "https://www.unloan.com.au",
+                "additionalValue": null,
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "comparisonRate": "0.0647",
+                "interestPaymentDue": "IN_ARREARS",
+                "loanPurpose": "INVESTMENT",
+                "repaymentType": "PRINCIPAL_AND_INTEREST",
+                "tiers": [
+                    {
+                        "minimumValue": 0,
+                        "name": "LVR",
+                        "unitOfMeasure": "PERCENT",
+                        "additionalInfo": null,
+                        "additionalInfoUri": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "For home loans at 'Loan to Valuation Ratio' of <=80%",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 0.8,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
             }
         ]
     },

@@ -3,7 +3,7 @@
         "brand": "Bank First",
         "description": "Basic Investment Loan Variable IO LVR<60%",
         "isTailored": false,
-        "lastUpdated": "2024-07-09T23:25:32.485226Z",
+        "lastUpdated": "2026-12-09T20:32:40.642681Z",
         "name": "Basic Investment Loan Variable IO LVR<60%",
         "productCategory": "RESIDENTIAL_MORTGAGES",
         "productId": "3a41c78b-f5c0-4225-a54f-cf5d627f7431",
@@ -20,7 +20,7 @@
             "additionalBundleUris": null
         },
         "applicationUri": "https://applications.bankfirst.com.au/cip/bankfirst/p/bankfirst/homeloan/application.html",
-        "brandName": "Bank First",
+        "brandName": "Bank First Production",
         "cardArt": [],
         "effectiveFrom": "2024-03-25T13:00:00Z",
         "effectiveTo": null,
@@ -29,47 +29,53 @@
         "depositRates": [],
         "eligibility": [
             {
-                "eligibilityType": "RESIDENCY_STATUS",
-                "additionalInfo": "",
+                "eligibilityType": "OTHER",
+                "additionalInfo": "Available to members only.",
                 "additionalInfoUri": null,
-                "additionalValue": " Individual applications must be permanent residents and joint accounts require at least one permanent resident as well as additional requirements for the non-resident applicants."
+                "additionalValue": null
             },
             {
                 "eligibilityType": "MIN_AGE",
-                "additionalInfo": "",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": "18"
             },
             {
-                "eligibilityType": "OTHER",
-                "additionalInfo": "Available to members only.",
+                "eligibilityType": "RESIDENCY_STATUS",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
-                "additionalValue": ""
+                "additionalValue": " Individual applications must be permanent residents and joint accounts require at least one permanent resident as well as additional requirements for the non-resident applicants."
             }
         ],
         "features": [
-            {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
             {
                 "featureType": "REDRAW",
                 "additionalInfo": "Minimum of $500 per redraw",
                 "additionalInfoUri": null,
                 "additionalValue": null
+            },
+            {
+                "featureType": "NPP_PAYID",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "EXTRA_REPAYMENTS",
+                "additionalInfo": "Ability to make additional repayments on a variable rate loan with no cost",
+                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/188Xz/XoowY/original/Basic_Home_Loan_TMD",
+                "additionalValue": null
             }
         ],
         "fees": [
             {
-                "feeType": "EVENT",
+                "feeType": "EXIT",
                 "name": "Discharge Of Mortgage Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
@@ -83,28 +89,14 @@
                 "transactionRate": null
             },
             {
-                "feeType": "VARIABLE",
+                "feeType": "UPFRONT",
                 "name": "Settlement Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
                 "additionalInfo": "Costs associated with processing the documentation and settlement of the loan",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
-                "amount": "400.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
-                "name": "Arrears Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "Applies when a loan is 7 and 30 calendar days in arrears",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "20.00",
+                "amount": "595.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
@@ -114,28 +106,25 @@
         "lendingRates": [
             {
                 "lendingRateType": "VARIABLE",
-                "rate": "0.0654000000000000",
+                "rate": "0.0673",
                 "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
-                "comparisonRate": "0.0643000000000000",
+                "comparisonRate": "0.067",
                 "interestPaymentDue": "IN_ARREARS",
                 "loanPurpose": "INVESTMENT",
                 "repaymentType": "INTEREST_ONLY",
                 "tiers": [
                     {
-                        "minimumValue": 0.0,
+                        "minimumValue": 0,
                         "name": "LVR up to 60%",
                         "unitOfMeasure": "PERCENT",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": null,
-                            "additionalInfoUri": null
-                        },
-                        "maximumValue": 60.0,
+                        "applicabilityConditions": null,
+                        "maximumValue": 0.6,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]

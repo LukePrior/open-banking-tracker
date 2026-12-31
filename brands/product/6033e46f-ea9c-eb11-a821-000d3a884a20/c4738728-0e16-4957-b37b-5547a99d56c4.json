@@ -3,7 +3,7 @@
         "brand": "Bank First",
         "description": "Savings Account",
         "isTailored": false,
-        "lastUpdated": "2024-05-13T01:26:33.896246Z",
+        "lastUpdated": "2026-11-23T20:13:59.680718Z",
         "name": "Online Saver Account",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "c4738728-0e16-4957-b37b-5547a99d56c4",
@@ -19,8 +19,8 @@
             "additionalFeesAndPricingUris": null,
             "additionalBundleUris": null
         },
-        "applicationUri": "https://forms.bankfirst.com.au/form.php?c=107&f=144",
-        "brandName": "Bank First",
+        "applicationUri": "https://form.bankfirst.com.au/account-application",
+        "brandName": "Bank First Production",
         "cardArt": [],
         "effectiveFrom": null,
         "effectiveTo": null,
@@ -29,47 +29,41 @@
         "depositRates": [
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.0005000000000000",
-                "additionalInfo": "",
+                "rate": "0.043",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 0.0,
-                        "name": "Online Saver Account_Tier_1",
+                        "minimumValue": 150000,
+                        "name": "Online Saver Account_Tier_3",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": "",
-                            "additionalInfoUri": null
-                        },
-                        "maximumValue": 1999.99,
+                        "applicabilityConditions": null,
+                        "maximumValue": null,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]
             },
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.0380000000000000",
-                "additionalInfo": "",
+                "rate": "0.043",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 2000.0,
+                        "minimumValue": 2000,
                         "name": "Online Saver Account_Tier_2",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": "",
-                            "additionalInfoUri": null
-                        },
+                        "applicabilityConditions": null,
                         "maximumValue": 149999.99,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
@@ -77,24 +71,21 @@
             },
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.0380000000000000",
-                "additionalInfo": "",
+                "rate": "0.0005",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 150000.0,
-                        "name": "Online Saver Account_Tier_3",
+                        "minimumValue": 0,
+                        "name": "Online Saver Account_Tier_1",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": "",
-                            "additionalInfoUri": null
-                        },
-                        "maximumValue": null,
+                        "applicabilityConditions": null,
+                        "maximumValue": 1999.99,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]
@@ -102,42 +93,24 @@
         ],
         "eligibility": [
             {
-                "eligibilityType": "OTHER",
-                "additionalInfo": "Available to members only",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
                 "eligibilityType": "MIN_AGE",
                 "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": "18"
+            },
+            {
+                "eligibilityType": "OTHER",
+                "additionalInfo": "Available to members only",
+                "additionalInfoUri": null,
+                "additionalValue": null
             }
         ],
         "features": [
             {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": "",
+                "featureType": "OTHER",
+                "additionalInfo": "Phone Banking is available",
                 "additionalInfoUri": null,
                 "additionalValue": null
-            },
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": "Bpay"
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": "Bpay view"
             },
             {
                 "featureType": "OTHER",
@@ -146,19 +119,93 @@
                 "additionalValue": null
             },
             {
-                "featureType": "OTHER",
-                "additionalInfo": "Phone Banking is available",
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "Bpay"
+            },
+            {
+                "featureType": "NPP_PAYID",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null
             }
         ],
         "fees": [
             {
+                "feeType": "UPFRONT",
+                "name": "Non- Individual Membership Establishment Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "Applies when a Non-Individual membership is established",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "50.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "PERIODIC",
+                "name": "Inactive Membership Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": null,
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1Y",
+                "amount": "30.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "PERIODIC",
+                "name": "Account Keeping Fees",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": null,
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1M",
+                "amount": "0.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Direct Debit Stop Request",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": null,
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "9.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
                 "feeType": "EVENT",
                 "name": "Direct Entry Return Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": "",
+                "additionalInfo": null,
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
                 "amount": "2.50",
@@ -183,20 +230,6 @@
             },
             {
                 "feeType": "EVENT",
-                "name": "Statement Request",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "Fee charged $2 per month applies.",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "2.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
                 "name": "Overdrawn Account Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
@@ -204,76 +237,6 @@
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
                 "amount": "15.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
-                "name": "Direct Debit Dishonour Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "15.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
-                "name": "Direct Debit Stop Request",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "9.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "PERIODIC",
-                "name": "Account Keeping Fees",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1M",
-                "amount": "0.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "PERIODIC",
-                "name": "Inactive Membership Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1Y",
-                "amount": "30.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "UPFRONT",
-                "name": "Non- Individual Membership Establishment Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "Applies when a Non-Individual membership is established",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "50.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],

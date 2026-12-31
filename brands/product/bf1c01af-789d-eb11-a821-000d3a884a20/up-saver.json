@@ -3,15 +3,15 @@
         "productId": "up-saver",
         "effectiveFrom": "2019-07-02T00:00:00+10:00",
         "effectiveTo": "9999-12-30T01:00:00+11:00",
-        "lastUpdated": "2024-01-29T10:59:42+11:00",
+        "lastUpdated": "2026-11-12T00:00:06+11:00",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "name": "Up Saver",
-        "description": "Up\u2019s competitive savings account. Up Savers are free to use, and they pay up to 4.35% p.a. interest. You can transfer money to and from your Up Savers and your Everyday Account as much as you like.",
+        "description": "Up Savers are free to use and pay up to 5.85% p.a. interest per month. Create up to 50 Savers that include features to support money management, like Pay Splitting and scheduled transfers.",
         "brand": "Up",
         "brandName": "Up",
         "isTailored": false,
         "additionalInformation": {
-            "overviewUri": "https://up.com.au/life_savers",
+            "overviewUri": "https://up.com.au/saving",
             "termsUri": "https://up.com.au/product-terms/",
             "eligibilityUri": "https://up.com.au/product-terms/#keyfeaturestable",
             "feesAndPricingUri": "https://up.com.au/pricing/"
@@ -21,6 +21,7 @@
                 "featureType": "DIGITAL_BANKING"
             }
         ],
+        "constraints": [],
         "eligibility": [
             {
                 "eligibilityType": "MIN_AGE",
@@ -36,21 +37,45 @@
             },
             {
                 "depositRateType": "BONUS",
-                "rate": "0.0435",
+                "rate": "0.0385",
                 "calculationFrequency": "P1D",
                 "applicationFrequency": "P1M",
                 "tiers": [
                     {
                         "name": "Combined Balance Limit",
                         "unitOfMeasure": "DOLLAR",
-                        "minimumValue": 0,
-                        "maximumValue": 1000000,
+                        "minimumValue": 0.0,
+                        "maximumValue": 250000.0,
                         "rateApplicationMethod": "PER_TIER",
-                        "additionalInfo": "Available on multiple Savers, up to a combined balance of $1,000,000.",
+                        "additionalInfo": "Available on multiple Savers, up to a combined balance of $250,000.",
                         "additionalInfoUri": "https://up.com.au/pricing/"
                     }
                 ],
-                "additionalValue": "5 or more successful card purchases per month from your Everyday Account. No monthly deposits required."
+                "additionalValue": "Earn a total 5.85% on any eligible Saver when you make 5 or more eligible card purchases from your Everyday Account and no withdrawals are made from that Saver during the month. No monthly deposit required."
+            },
+            {
+                "depositRateType": "BONUS",
+                "rate": "0.02",
+                "calculationFrequency": "P1D",
+                "applicationFrequency": "P1M",
+                "additionalValue": "Earn a total 2.00% on any eligible Saver you withdraw from during the month, when you make 5 or more eligible card purchases from your Everyday Account."
+            },
+            {
+                "depositRateType": "BONUS",
+                "rate": "0.02",
+                "calculationFrequency": "P1D",
+                "applicationFrequency": "P1M",
+                "tiers": [
+                    {
+                        "name": "Combined Balance Limit",
+                        "unitOfMeasure": "DOLLAR",
+                        "minimumValue": 250000.01,
+                        "rateApplicationMethod": "PER_TIER",
+                        "additionalInfo": "Available on multiple Savers, exceeding a combined balance of $250,000.",
+                        "additionalInfoUri": "https://up.com.au/pricing/"
+                    }
+                ],
+                "additionalValue": "This rate applies to the portion of your combined Saver balances above $250,000, when no withdrawals are made during the month and you make 5 or more eligible card purchases from your Everyday Account."
             }
         ],
         "lendingRates": [
@@ -59,6 +84,7 @@
                 "rate": "0.1123",
                 "calculationFrequency": "P1D",
                 "applicationFrequency": "P1M",
+                "interestPaymentDue": "IN_ARREARS",
                 "additionalInfo": "The interest rate that applies on overdrawn amounts. We may calculate interest on the overdrawn amount on a daily basis, and debit it to your account monthly for the UP Saver Account, until the overdrawn amount is repaid.",
                 "additionalInfoUri": "https://up.com.au/product-terms/#section-b"
             }

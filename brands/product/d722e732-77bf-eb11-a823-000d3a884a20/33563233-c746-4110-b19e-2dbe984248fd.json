@@ -1,16 +1,16 @@
 {
     "data": {
         "brand": "THE CAPRICORNIAN",
-        "description": "iSaver Account",
+        "description": "An internet-based savings account to help reach your saving goals faster.\n\nThis online account provides anytime access and rewards you with interest. As an added bonus, the iSaver can be used as an offset account for eligible home loan products to help reduce the monthly interest on your loan.",
         "isTailored": false,
-        "lastUpdated": "2024-05-13T02:16:19.625394Z",
+        "lastUpdated": "2026-10-08T20:00:00.444609Z",
         "name": "iSaver",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "33563233-c746-4110-b19e-2dbe984248fd",
         "additionalInformation": {
             "overviewUri": "https://www.capricornian.com.au/banking/i-saver-banking-account/",
             "termsUri": "https://www.capricornian.com.au/conditions-of-use/",
-            "eligibilityUri": "https://www.capricornian.com.au/banking/i-saver-banking-account/",
+            "eligibilityUri": "https://www.capricornian.com.au/about-us/reports-policies-disclosures/target-market-determinations/",
             "feesAndPricingUri": "https://www.capricornian.com.au/about-us/product-rate-fee-disclosures/",
             "bundleUri": null,
             "additionalOverviewUris": null,
@@ -19,29 +19,50 @@
             "additionalFeesAndPricingUris": null,
             "additionalBundleUris": null
         },
-        "applicationUri": "https://forms.capricornian.com.au/form.php?f=17",
+        "applicationUri": "https://www.capricornian.com.au/about-us/contact-us/",
         "brandName": "THE CAPRICORNIAN",
         "cardArt": [],
-        "effectiveFrom": "2023-07-10T14:00:00Z",
+        "effectiveFrom": "2024-10-31T14:00:00Z",
         "effectiveTo": null,
         "bundles": [],
         "constraints": [],
         "depositRates": [
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.0000000000000000",
-                "additionalInfo": "",
+                "rate": "0.0045",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 0.0,
+                        "minimumValue": 5000,
+                        "name": "ISAVER_Tier_2",
+                        "unitOfMeasure": "DOLLAR",
+                        "additionalInfo": null,
+                        "additionalInfoUri": "https://www.capricornian.com.au/banking/i-saver-banking-account/",
+                        "applicabilityConditions": null,
+                        "maximumValue": 49999.99,
+                        "rateApplicationMethod": "WHOLE_BALANCE"
+                    }
+                ]
+            },
+            {
+                "depositRateType": "VARIABLE",
+                "rate": "0.00",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": null,
+                "applicationFrequency": "P1M",
+                "calculationFrequency": "P1D",
+                "tiers": [
+                    {
+                        "minimumValue": 0,
                         "name": "ISAVER_Tier_1",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
-                        "additionalInfoUri": null,
+                        "additionalInfoUri": "https://www.capricornian.com.au/banking/i-saver-banking-account/",
                         "applicabilityConditions": null,
                         "maximumValue": 4999.99,
                         "rateApplicationMethod": "WHOLE_BALANCE"
@@ -50,47 +71,20 @@
             },
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.0090000000000000",
-                "additionalInfo": "",
+                "rate": "0.006",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 5000.0,
-                        "name": "ISAVER_Tier_2",
-                        "unitOfMeasure": "DOLLAR",
-                        "additionalInfo": null,
-                        "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": "",
-                            "additionalInfoUri": null
-                        },
-                        "maximumValue": 49999.99,
-                        "rateApplicationMethod": "WHOLE_BALANCE"
-                    }
-                ]
-            },
-            {
-                "depositRateType": "VARIABLE",
-                "rate": "0.0105000000000000",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": null,
-                "applicationFrequency": "P1M",
-                "calculationFrequency": "P1D",
-                "tiers": [
-                    {
-                        "minimumValue": 50000.0,
+                        "minimumValue": 50000,
                         "name": "ISAVER_Tier_3",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
-                        "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": "",
-                            "additionalInfoUri": null
-                        },
+                        "additionalInfoUri": "https://www.capricornian.com.au/banking/i-saver-banking-account/",
+                        "applicabilityConditions": null,
                         "maximumValue": null,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
@@ -99,195 +93,103 @@
         ],
         "eligibility": [
             {
-                "eligibilityType": "RESIDENCY_STATUS",
-                "additionalInfo": "Individuals must be citizens or permanent residents of Australia",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
                 "eligibilityType": "OTHER",
                 "additionalInfo": "You will need to become a member of the Credit Union before we can issue The Capricornian Account and Access Facility to you",
                 "additionalInfoUri": null,
                 "additionalValue": null
+            },
+            {
+                "eligibilityType": "RESIDENCY_STATUS",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "Individuals must be citizens or permanent residents of Australia"
             }
         ],
         "features": [
             {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": "Banking app available",
+                "featureType": "OFFSET",
+                "additionalInfo": "For eligible The Capricornian Ltd, Mortgage Loan products",
                 "additionalInfoUri": null,
-                "additionalValue": "Access is available to online banking features for the product"
-            },
-            {
-                "featureType": "NPP_ENABLED",
-                "additionalInfo": "Osko by BPAY available",
-                "additionalInfoUri": null,
-                "additionalValue": "An account of this product type can be used to receive funds as a result of a BSB/Number based NPP payment"
-            },
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": "Osko by BPAY available",
-                "additionalInfoUri": null,
-                "additionalValue": "An account of this product type can be used as the target of an NPP PayID"
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": "BPAY available"
-            },
-            {
-                "featureType": "NOTIFICATIONS",
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": "SMS and/or email notifications available"
+                "additionalValue": null
             },
             {
                 "featureType": "OTHER",
-                "additionalInfo": "Our sweep service automatically transfers funds from certain savings accounts to cover most transactions which would otherwise exceed your transasction account's available balance",
+                "additionalInfo": "Account sweep available\nOur sweep service automatically transfers funds from certain savings accounts to cover most transactions which would otherwise exceed your transaction account's available balance",
                 "additionalInfoUri": null,
-                "additionalValue": "Account sweep available"
+                "additionalValue": null
+            },
+            {
+                "featureType": "NPP_PAYID",
+                "additionalInfo": "An account of this product type can be used as the target of an NPP PayID. Osko by BPAY available",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "NPP_ENABLED",
+                "additionalInfo": "An account of this product type can be used to receive funds as a result of a BSB/Number based NPP payment. Osko by BPAY available",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "NOTIFICATIONS",
+                "additionalInfo": "SMS and/or email notifications available",
+                "additionalInfoUri": null,
+                "additionalValue": "Notification via email, SMS or secure message in online banking."
+            },
+            {
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": "Online banking and mobile app",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "BPAY Transaction"
             }
         ],
         "fees": [
             {
-                "feeType": "PERIODIC",
-                "name": "ACCOUNT_SERVICE_FEE",
-                "accrualFrequency": "P1M",
-                "accruedRate": null,
-                "additionalInfo": "",
-                "additionalInfoUri": null,
-                "additionalValue": null,
-                "amount": "6.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [
-                    {
-                        "description": "Account Service Fee Exemption",
-                        "discountType": "ELIGIBILITY_ONLY",
-                        "accruedRate": null,
-                        "additionalInfo": "",
-                        "additionalInfoUri": null,
-                        "additionalValue": null,
-                        "amount": "0.00000000",
-                        "balanceRate": null,
-                        "eligibility": [
-                            {
-                                "discountEligibilityType": "OTHER",
-                                "additionalInfo": "First account free meeting the following criteria; member is 25 years or younger, member is 65 years and older, minimum deposit or lending balance of $20,000 held within membership.",
-                                "additionalInfoUri": null,
-                                "additionalValue": null
-                            }
-                        ],
-                        "feeRate": null,
-                        "transactionRate": null
-                    }
-                ],
-                "transactionRate": null
-            },
-            {
                 "feeType": "TRANSACTION",
-                "name": "EXTERNAL_FUNDS_TRANSFER",
-                "accrualFrequency": "P1M",
+                "name": "Direct Debits",
+                "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": "",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "amount": "1.00",
                 "balanceRate": null,
                 "currency": "AUD",
-                "discounts": [
-                    {
-                        "description": "Transaction Fee Rebate",
-                        "discountType": "ELIGIBILITY_ONLY",
-                        "accruedRate": null,
-                        "additionalInfo": "",
-                        "additionalInfoUri": null,
-                        "additionalValue": null,
-                        "amount": "15.00000000",
-                        "balanceRate": null,
-                        "eligibility": [
-                            {
-                                "discountEligibilityType": "OTHER",
-                                "additionalInfo": "For members who old at least 2000 Capricornian Investment Shares for the entire month are entitled to a transaction fee rebate of up to $15 per month. The rebate only applies to accounts conducted under the membership as the investment.",
-                                "additionalInfoUri": null,
-                                "additionalValue": null
-                            }
-                        ],
-                        "feeRate": null,
-                        "transactionRate": null
-                    }
-                ],
+                "discounts": [],
                 "transactionRate": null
             },
             {
                 "feeType": "TRANSACTION",
                 "name": "BPAY",
-                "accrualFrequency": "P1M",
+                "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": "",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "amount": "1.00",
                 "balanceRate": null,
                 "currency": "AUD",
-                "discounts": [
-                    {
-                        "description": "Transaction Fee Rebate",
-                        "discountType": "ELIGIBILITY_ONLY",
-                        "accruedRate": null,
-                        "additionalInfo": "",
-                        "additionalInfoUri": null,
-                        "additionalValue": null,
-                        "amount": "15.00000000",
-                        "balanceRate": null,
-                        "eligibility": [
-                            {
-                                "discountEligibilityType": "OTHER",
-                                "additionalInfo": "For members who old at least 2000 Capricornian Investment Shares for the entire month are entitled to a transaction fee rebate of up to $15 per month. The rebate only applies to accounts conducted under the membership as the investment.",
-                                "additionalInfoUri": null,
-                                "additionalValue": null
-                            }
-                        ],
-                        "feeRate": null,
-                        "transactionRate": null
-                    }
-                ],
+                "discounts": [],
                 "transactionRate": null
             },
             {
                 "feeType": "TRANSACTION",
-                "name": "DIRECT_DEBITS",
-                "accrualFrequency": "P1M",
+                "name": "External Funds Transfer",
+                "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": "",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "amount": "1.00",
                 "balanceRate": null,
                 "currency": "AUD",
-                "discounts": [
-                    {
-                        "description": "Transaction Fee Rebate",
-                        "discountType": "ELIGIBILITY_ONLY",
-                        "accruedRate": null,
-                        "additionalInfo": "",
-                        "additionalInfoUri": null,
-                        "additionalValue": null,
-                        "amount": "15.00000000",
-                        "balanceRate": null,
-                        "eligibility": [
-                            {
-                                "discountEligibilityType": "OTHER",
-                                "additionalInfo": "For members who old at least 2000 Capricornian Investment Shares for the entire month are entitled to a transaction fee rebate of up to $15 per month. The rebate only applies to accounts conducted under the membership as the investment.",
-                                "additionalInfoUri": null,
-                                "additionalValue": null
-                            }
-                        ],
-                        "feeRate": null,
-                        "transactionRate": null
-                    }
-                ],
+                "discounts": [],
                 "transactionRate": null
             }
         ],
