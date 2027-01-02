@@ -3,7 +3,7 @@
         "brand": "Bank First",
         "description": "Child Savings Account",
         "isTailored": false,
-        "lastUpdated": "2026-11-23T20:14:05.92104Z",
+        "lastUpdated": "2024-05-13T01:26:33.896246Z",
         "name": "First Saver Account",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "2e9788d2-636a-4c59-9f2b-1e23935028ff",
@@ -19,8 +19,8 @@
             "additionalFeesAndPricingUris": null,
             "additionalBundleUris": null
         },
-        "applicationUri": "https://form.bankfirst.com.au/account-application",
-        "brandName": "Bank First Production",
+        "applicationUri": "https://forms.bankfirst.com.au/form.php?c=107&f=144",
+        "brandName": "Bank First",
         "cardArt": [],
         "effectiveFrom": null,
         "effectiveTo": null,
@@ -29,42 +29,48 @@
         "depositRates": [
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.049",
-                "additionalInfo": null,
+                "rate": "0.0440000000000000",
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P3M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 2000,
-                        "name": "First Saver Account_Tier_2",
+                        "minimumValue": 0.0,
+                        "name": "First Saver Account_Tier_1",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": null,
-                        "maximumValue": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 1999.99,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]
             },
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.049",
-                "additionalInfo": null,
+                "rate": "0.0440000000000000",
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P3M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 0,
-                        "name": "First Saver Account_Tier_1",
+                        "minimumValue": 2000.0,
+                        "name": "First Saver Account_Tier_2",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": null,
-                        "maximumValue": 1999.99,
+                        "applicabilityConditions": {
+                            "additionalInfo": "",
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": null,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]
@@ -72,93 +78,51 @@
         ],
         "eligibility": [
             {
-                "eligibilityType": "MAX_AGE",
-                "additionalInfo": "17 years or less",
-                "additionalInfoUri": null,
-                "additionalValue": "17"
-            },
-            {
                 "eligibilityType": "OTHER",
                 "additionalInfo": "Available to members only",
                 "additionalInfoUri": null,
                 "additionalValue": null
+            },
+            {
+                "eligibilityType": "MAX_AGE",
+                "additionalInfo": "17 years or less",
+                "additionalInfoUri": null,
+                "additionalValue": "17"
             }
         ],
         "features": [
-            {
-                "featureType": "OTHER",
-                "additionalInfo": "Other service related charges apply based on your circumstances",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": "Bpay"
-            },
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
             {
                 "featureType": "DIGITAL_BANKING",
                 "additionalInfo": "The minimum age to register for internet banking is 12 years old and the child must be a signatory on the account. However, a child that wants to register and is aged between 12-14 years old can be registered, so long as they have a parent/guardian attached to the account that is also is a signatory.",
                 "additionalInfoUri": null,
                 "additionalValue": null
+            },
+            {
+                "featureType": "NPP_PAYID",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": "Bpay"
+            },
+            {
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": "Bpay view"
+            },
+            {
+                "featureType": "OTHER",
+                "additionalInfo": "Other service related charges apply based on your circumstances",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null
             }
         ],
         "fees": [
-            {
-                "feeType": "PERIODIC",
-                "name": "Account Keeping Fees",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": null,
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1M",
-                "amount": "0.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
-                "name": "Direct Entry Return Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": null,
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "2.50",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
-                "name": "Direct Debit Stop Request",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": null,
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "9.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
             {
                 "feeType": "EVENT",
                 "name": "Coin Handling Fee",
@@ -174,11 +138,81 @@
                 "transactionRate": null
             },
             {
+                "feeType": "EVENT",
+                "name": "Statement Request",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "Fee charged $2 per month applies.",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "2.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Direct Debit Dishonour Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "15.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Direct Debit Stop Request",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "9.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Direct Entry Return Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "2.50",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "PERIODIC",
+                "name": "Account Keeping Fees",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1M",
+                "amount": "0.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
                 "feeType": "PERIODIC",
                 "name": "Inactive Membership Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": null,
+                "additionalInfo": "",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": "P1Y",
                 "amount": "30.00",

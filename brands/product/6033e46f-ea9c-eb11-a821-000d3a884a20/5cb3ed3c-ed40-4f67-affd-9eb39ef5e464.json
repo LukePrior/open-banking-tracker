@@ -3,7 +3,7 @@
         "brand": "Bank First",
         "description": "Premier Package Home Loan Owner Occupied 2 year fixed LVR >80%  <90%",
         "isTailored": false,
-        "lastUpdated": "2026-12-09T20:44:22.039534Z",
+        "lastUpdated": "2024-07-10T00:17:40.258219Z",
         "name": "Premier Package Home Loan Owner Occupied 2 year fixed LVR >80%  <90%",
         "productCategory": "RESIDENTIAL_MORTGAGES",
         "productId": "5cb3ed3c-ed40-4f67-affd-9eb39ef5e464",
@@ -20,7 +20,7 @@
             "additionalBundleUris": null
         },
         "applicationUri": "https://applications.bankfirst.com.au/cip/bankfirst/p/bankfirst/homeloan/application.html",
-        "brandName": "Bank First Production",
+        "brandName": "Bank First",
         "cardArt": [],
         "effectiveFrom": null,
         "effectiveTo": null,
@@ -28,7 +28,7 @@
         "constraints": [
             {
                 "constraintType": "MIN_LIMIT",
-                "additionalInfo": null,
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": "50000.00"
             }
@@ -36,10 +36,10 @@
         "depositRates": [],
         "eligibility": [
             {
-                "eligibilityType": "RESIDENCY_STATUS",
-                "additionalInfo": null,
+                "eligibilityType": "OTHER",
+                "additionalInfo": "Available to members only.",
                 "additionalInfoUri": null,
-                "additionalValue": "Individual applications must be permanent residents and joint accounts require at least one permanent resident as well as additional requirements for the non-residant applicants."
+                "additionalValue": null
             },
             {
                 "eligibilityType": "MIN_AGE",
@@ -48,25 +48,13 @@
                 "additionalValue": "18"
             },
             {
-                "eligibilityType": "OTHER",
-                "additionalInfo": "Available to members only.",
+                "eligibilityType": "RESIDENCY_STATUS",
+                "additionalInfo": null,
                 "additionalInfoUri": null,
-                "additionalValue": null
+                "additionalValue": "Individual applications must be permanent residents and joint accounts require at least one permanent resident as well as additional requirements for the non-residant applicants."
             }
         ],
         "features": [
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
             {
                 "featureType": "REDRAW",
                 "additionalInfo": "Minimum of $500 per redraw",
@@ -74,49 +62,35 @@
                 "additionalValue": null
             },
             {
-                "featureType": "EXTRA_REPAYMENTS",
-                "additionalInfo": "Ability to make up to $30,000 p.a. in additional repayments during the fixed rate period without incurring a break cost; additional repayments will incur a break cost",
-                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/188Xz/oGGzn/original/Premier_Package_Home_Loan_TMD",
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
                 "additionalValue": null
             },
             {
-                "featureType": "OTHER",
-                "additionalInfo": "Split Loan: You can split your home loan into a variable and fixed option.",
+                "featureType": "NPP_PAYID",
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": null
             }
         ],
         "fees": [
             {
-                "feeType": "VARIABLE",
-                "name": "Break Cost Fee",
+                "feeType": "EVENT",
+                "name": "Arrears Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": "Applies when during the fixed term the loan is repaid early, transferred to a variable loan or additional payments exceed $30,000 p.a.",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf",
-                "additionalValue": null,
-                "amount": null,
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "PERIODIC",
-                "name": "Premier Package Home Loan Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "$390 per annum",
+                "additionalInfo": "Applies when a loan is 7 and 30 calendar days in arrears",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1Y",
-                "amount": "390.00",
+                "additionalValue": null,
+                "amount": "20.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
                 "transactionRate": null
             },
             {
-                "feeType": "EXIT",
+                "feeType": "EVENT",
                 "name": "Discharge Of Mortgage Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
@@ -130,14 +104,42 @@
                 "transactionRate": null
             },
             {
-                "feeType": "UPFRONT",
+                "feeType": "PERIODIC",
+                "name": "Premier Package Home Loan Fee",
+                "accrualFrequency": "P1Y",
+                "accruedRate": null,
+                "additionalInfo": "$390 per annum",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1Y",
+                "amount": "390.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "VARIABLE",
                 "name": "Settlement Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
                 "additionalInfo": "Costs associated with processing the documentation and settlement of the loan",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
-                "amount": "595.00",
+                "amount": "400.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "VARIABLE",
+                "name": "Break Cost Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "Applies when during the fixed term the loan is repaid early, transferred to a variable loan or additional payments exceed $30,000 p.a.",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf",
+                "additionalValue": null,
+                "amount": null,
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
@@ -147,25 +149,28 @@
         "lendingRates": [
             {
                 "lendingRateType": "FIXED",
-                "rate": "0.0694",
+                "rate": "0.0619000000000000",
                 "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": "P24M",
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
-                "comparisonRate": "0.0778",
+                "comparisonRate": "0.0714000000000000",
                 "interestPaymentDue": "IN_ARREARS",
                 "loanPurpose": "OWNER_OCCUPIED",
                 "repaymentType": "PRINCIPAL_AND_INTEREST",
                 "tiers": [
                     {
-                        "minimumValue": 0.8001,
+                        "minimumValue": 80.01,
                         "name": "LVR above 80% - 90%",
                         "unitOfMeasure": "PERCENT",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": null,
-                        "maximumValue": 0.9,
+                        "applicabilityConditions": {
+                            "additionalInfo": null,
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 90.0,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]

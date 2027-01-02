@@ -3,7 +3,7 @@
         "brand": "Bank First",
         "description": "Premier Package Home Loan Owner Occupied Construction Variable LVR>90%",
         "isTailored": false,
-        "lastUpdated": "2026-11-23T20:14:28.935649Z",
+        "lastUpdated": "2024-07-09T23:27:21.285749Z",
         "name": "Premier Package Home Loan Owner Occupied Construction Variable LVR>90%",
         "productCategory": "RESIDENTIAL_MORTGAGES",
         "productId": "2fbc754c-2201-4879-88a0-f86bb65d3783",
@@ -20,7 +20,7 @@
             "additionalBundleUris": null
         },
         "applicationUri": "https://applications.bankfirst.com.au/cip/bankfirst/p/bankfirst/homeloan/application.html",
-        "brandName": "Bank First Production",
+        "brandName": "Bank First",
         "cardArt": [],
         "effectiveFrom": null,
         "effectiveTo": null,
@@ -28,6 +28,12 @@
         "constraints": [],
         "depositRates": [],
         "eligibility": [
+            {
+                "eligibilityType": "MIN_AGE",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "18"
+            },
             {
                 "eligibilityType": "OTHER",
                 "additionalInfo": "Available to members only.",
@@ -39,21 +45,9 @@
                 "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": "Individual applications must be permanent residents and joint accounts require at least one permanent resident as well as additional requirements for the non-residant applicants."
-            },
-            {
-                "eligibilityType": "MIN_AGE",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": "18"
             }
         ],
         "features": [
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
             {
                 "featureType": "REDRAW",
                 "additionalInfo": "Minimum of $500 per redraw",
@@ -61,15 +55,15 @@
                 "additionalValue": null
             },
             {
-                "featureType": "OTHER",
-                "additionalInfo": "Split Loan: You can split your home loan into a variable and fixed option.",
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": null
             },
             {
-                "featureType": "EXTRA_REPAYMENTS",
-                "additionalInfo": "Ability to make additional repayments on a variable rate loan with no cost",
-                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/188Xz/oGGzn/original/Premier_Package_Home_Loan_TMD",
+                "featureType": "NPP_PAYID",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
                 "additionalValue": null
             },
             {
@@ -77,17 +71,39 @@
                 "additionalInfo": "Not available during fixed interest rate period. When you link a transaction account to an offset facility, you earn no interest under the transaction account even if the balance of the transaction account exceeds the loan balance.",
                 "additionalInfoUri": null,
                 "additionalValue": null
-            },
-            {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
             }
         ],
         "fees": [
             {
-                "feeType": "EXIT",
+                "feeType": "EVENT",
+                "name": "Arrears Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "Applies when a loan is 7 and 30 calendar days in arrears",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "20.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "PERIODIC",
+                "name": "Premier Package Home Loan Fee",
+                "accrualFrequency": "P1Y",
+                "accruedRate": null,
+                "additionalInfo": "$390 per annum",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1Y",
+                "amount": "390.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
                 "name": "Discharge Of Mortgage Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
@@ -101,28 +117,14 @@
                 "transactionRate": null
             },
             {
-                "feeType": "PERIODIC",
-                "name": "Premier Package Home Loan Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": "$390 per annum",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1Y",
-                "amount": "390.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "UPFRONT",
+                "feeType": "VARIABLE",
                 "name": "Settlement Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
                 "additionalInfo": "Costs associated with processing the documentation and settlement of the loan",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
-                "amount": "595.00",
+                "amount": "400.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
@@ -132,25 +134,28 @@
         "lendingRates": [
             {
                 "lendingRateType": "VARIABLE",
-                "rate": "0.0828",
+                "rate": "0.0773000000000000",
                 "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
-                "comparisonRate": "0.0842",
+                "comparisonRate": "0.0786000000000000",
                 "interestPaymentDue": "IN_ARREARS",
                 "loanPurpose": "OWNER_OCCUPIED",
                 "repaymentType": "INTEREST_ONLY",
                 "tiers": [
                     {
-                        "minimumValue": 0.9001,
+                        "minimumValue": 90.01,
                         "name": "LVR above 90%",
                         "unitOfMeasure": "PERCENT",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": null,
-                        "maximumValue": 0.98,
+                        "applicabilityConditions": {
+                            "additionalInfo": null,
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 100.0,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]

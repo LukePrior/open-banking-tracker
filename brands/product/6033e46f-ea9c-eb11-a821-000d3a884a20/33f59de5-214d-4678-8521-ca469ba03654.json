@@ -3,12 +3,12 @@
         "brand": "Bank First",
         "description": "Complete Home Loan Owner Occupied Construction Variable LVR 80-90%",
         "isTailored": false,
-        "lastUpdated": "2026-11-23T20:09:42.620837Z",
+        "lastUpdated": "2024-07-09T23:29:02.494483Z",
         "name": "Complete Home Loan Owner Occupied Construction Variable LVR 80-90%",
         "productCategory": "RESIDENTIAL_MORTGAGES",
         "productId": "33f59de5-214d-4678-8521-ca469ba03654",
         "additionalInformation": {
-            "overviewUri": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan-owner-occupied",
+            "overviewUri": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan",
             "termsUri": "https://www.bankfirst.com.au/disclosure-documents",
             "eligibilityUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_a.pdf?la=en&hash=1BD3E51F84EC9362648BB08285FA0082715FEDB6",
             "feesAndPricingUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
@@ -20,7 +20,7 @@
             "additionalBundleUris": null
         },
         "applicationUri": "https://applications.bankfirst.com.au/cip/bankfirst/p/bankfirst/homeloan/application.html",
-        "brandName": "Bank First Production",
+        "brandName": "Bank First",
         "cardArt": [],
         "effectiveFrom": null,
         "effectiveTo": null,
@@ -29,16 +29,16 @@
         "depositRates": [],
         "eligibility": [
             {
-                "eligibilityType": "MIN_AGE",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": "18"
-            },
-            {
                 "eligibilityType": "OTHER",
                 "additionalInfo": "Available to members only.",
                 "additionalInfoUri": null,
                 "additionalValue": null
+            },
+            {
+                "eligibilityType": "MIN_AGE",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "18"
             },
             {
                 "eligibilityType": "RESIDENCY_STATUS",
@@ -49,39 +49,47 @@
         ],
         "features": [
             {
-                "featureType": "OFFSET",
-                "additionalInfo": "Not available during fixed interest rate period. When you link a transaction account to an offset facility, you earn no interest under the transaction account even if the balance of the transaction account exceeds the loan balance.",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
                 "featureType": "REDRAW",
                 "additionalInfo": "Minimum of $500 per redraw",
                 "additionalInfoUri": null,
                 "additionalValue": null
             },
             {
-                "featureType": "EXTRA_REPAYMENTS",
-                "additionalInfo": "Ability to make additional repayments on a variable rate loan with no cost",
-                "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/188Xz/w88az/original/Complete_Home_Loan_TMD",
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "NPP_PAYID",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "OFFSET",
+                "additionalInfo": "Not available during fixed interest rate period. When you link a transaction account to an offset facility, you earn no interest under the transaction account even if the balance of the transaction account exceeds the loan balance.",
+                "additionalInfoUri": null,
                 "additionalValue": null
             }
         ],
         "fees": [
             {
-                "feeType": "EXIT",
+                "feeType": "EVENT",
+                "name": "Arrears Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "Applies when a loan is 7 and 30 calendar days in arrears",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "20.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
                 "name": "Discharge Of Mortgage Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
@@ -95,14 +103,14 @@
                 "transactionRate": null
             },
             {
-                "feeType": "UPFRONT",
+                "feeType": "VARIABLE",
                 "name": "Settlement Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
                 "additionalInfo": "Costs associated with processing the documentation and settlement of the loan",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
-                "amount": "595.00",
+                "amount": "400.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
@@ -112,25 +120,28 @@
         "lendingRates": [
             {
                 "lendingRateType": "VARIABLE",
-                "rate": "0.0744",
+                "rate": "0.0684000000000000",
                 "additionalInfo": null,
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
-                "comparisonRate": "0.0727",
+                "comparisonRate": "0.0665000000000000",
                 "interestPaymentDue": "IN_ARREARS",
                 "loanPurpose": "OWNER_OCCUPIED",
                 "repaymentType": "INTEREST_ONLY",
                 "tiers": [
                     {
-                        "minimumValue": 0.8001,
+                        "minimumValue": 80.01,
                         "name": "LVR above 80% - 90%",
                         "unitOfMeasure": "PERCENT",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": null,
-                        "maximumValue": 0.9,
+                        "applicabilityConditions": {
+                            "additionalInfo": null,
+                            "additionalInfoUri": null
+                        },
+                        "maximumValue": 90.0,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
                 ]

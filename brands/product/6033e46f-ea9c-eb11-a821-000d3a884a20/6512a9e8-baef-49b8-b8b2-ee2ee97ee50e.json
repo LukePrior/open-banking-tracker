@@ -3,7 +3,7 @@
         "brand": "Bank First",
         "description": "Savings Account",
         "isTailored": false,
-        "lastUpdated": "2026-11-30T20:03:50.324777Z",
+        "lastUpdated": "2024-05-13T01:26:33.896246Z",
         "name": "First Home Bonus Saver Account",
         "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
         "productId": "6512a9e8-baef-49b8-b8b2-ee2ee97ee50e",
@@ -19,8 +19,8 @@
             "additionalFeesAndPricingUris": null,
             "additionalBundleUris": null
         },
-        "applicationUri": "https://form.bankfirst.com.au/account-application",
-        "brandName": "Bank First Production",
+        "applicationUri": "https://forms.bankfirst.com.au/form.php?c=107&f=144",
+        "brandName": "Bank First",
         "cardArt": [],
         "effectiveFrom": null,
         "effectiveTo": null,
@@ -29,20 +29,23 @@
         "depositRates": [
             {
                 "depositRateType": "VARIABLE",
-                "rate": "0.0005",
-                "additionalInfo": null,
+                "rate": "0.0005000000000000",
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": null,
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 0.01,
+                        "minimumValue": 0.0,
                         "name": "First Home Bonus Saver Account_Base Rate",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
-                        "applicabilityConditions": null,
+                        "applicabilityConditions": {
+                            "additionalInfo": "",
+                            "additionalInfoUri": null
+                        },
                         "maximumValue": null,
                         "rateApplicationMethod": "WHOLE_BALANCE"
                     }
@@ -50,35 +53,22 @@
             },
             {
                 "depositRateType": "BONUS",
-                "rate": "0.055",
-                "additionalInfo": null,
+                "rate": "0.0460000000000000",
+                "additionalInfo": "",
                 "additionalInfoUri": null,
                 "additionalValue": "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the calendar month",
                 "applicationFrequency": "P1M",
                 "calculationFrequency": "P1D",
                 "tiers": [
                     {
-                        "minimumValue": 0.01,
+                        "minimumValue": 0.0,
                         "name": "First Home Bonus Saver Account Bonus rate",
                         "unitOfMeasure": "DOLLAR",
                         "additionalInfo": null,
                         "additionalInfoUri": null,
                         "applicabilityConditions": {
-                            "additionalInfo": "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the month. ",
-                            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/k77y1/0EZVG/original/tc_part_a"
-                        },
-                        "maximumValue": null,
-                        "rateApplicationMethod": "WHOLE_BALANCE"
-                    },
-                    {
-                        "minimumValue": 0.01,
-                        "name": "First Home Bonus Saver Account Bonus rate",
-                        "unitOfMeasure": "DOLLAR",
-                        "additionalInfo": null,
-                        "additionalInfoUri": null,
-                        "applicabilityConditions": {
-                            "additionalInfo": "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the month. ",
-                            "additionalInfoUri": "https://cdn.intelligencebank.com/au/share/e3Gq6M/k77y1/0EZVG/original/tc_part_a"
+                            "additionalInfo": "",
+                            "additionalInfoUri": null
                         },
                         "maximumValue": null,
                         "rateApplicationMethod": "WHOLE_BALANCE"
@@ -87,18 +77,6 @@
             }
         ],
         "eligibility": [
-            {
-                "eligibilityType": "MIN_AGE",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": "18"
-            },
-            {
-                "eligibilityType": "OTHER",
-                "additionalInfo": "Only one First Home Bonus Saver Account can be held",
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
             {
                 "eligibilityType": "OTHER",
                 "additionalInfo": "Available to members only",
@@ -110,13 +88,49 @@
                 "additionalInfo": "Only available to first home buyers who have never owned real estate (vacant land or a dwelling) in Australia",
                 "additionalInfoUri": null,
                 "additionalValue": null
+            },
+            {
+                "eligibilityType": "OTHER",
+                "additionalInfo": "Only one First Home Bonus Saver Account can be held",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "eligibilityType": "MIN_AGE",
+                "additionalInfo": null,
+                "additionalInfoUri": null,
+                "additionalValue": "18"
             }
         ],
         "features": [
             {
+                "featureType": "DIGITAL_BANKING",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "NPP_PAYID",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": null
+            },
+            {
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": "Bpay"
+            },
+            {
+                "featureType": "BILL_PAYMENT",
+                "additionalInfo": "",
+                "additionalInfoUri": null,
+                "additionalValue": "Bpay view"
+            },
+            {
                 "featureType": "OTHER",
-                "additionalInfo": "Cash back of $600 will be paid when a new home loan is funded by the Bank and the account was held for a minimum of twelve months with a balance of $5,000 maintained over three consecutive months immediately prior to lodging a home loan application with the Bank. See T&C for more information.",
-                "additionalInfoUri": "https://www.bankfirst.com.au/disclosure-documents",
+                "additionalInfo": "Other service related charges apply based on your circumstances",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null
             },
             {
@@ -127,87 +141,21 @@
             },
             {
                 "featureType": "OTHER",
-                "additionalInfo": "Other service related charges apply based on your circumstances",
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "BILL_PAYMENT",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": "Bpay"
-            },
-            {
-                "featureType": "NPP_PAYID",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
-                "additionalValue": null
-            },
-            {
-                "featureType": "DIGITAL_BANKING",
-                "additionalInfo": null,
-                "additionalInfoUri": null,
+                "additionalInfo": "Cash back of $600 will be paid when a new home loan is funded by the Bank and the account was held for a minimum of twelve months with a balance of $5,000 maintained over three consecutive months immediately prior to lodging a home loan application with the Bank. See T&C for more information.",
+                "additionalInfoUri": "https://www.bankfirst.com.au/disclosure-documents",
                 "additionalValue": null
             }
         ],
         "fees": [
             {
-                "feeType": "PERIODIC",
-                "name": "Inactive Membership Fee",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": null,
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1Y",
-                "amount": "30.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "PERIODIC",
-                "name": "Account Keeping Fees",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": null,
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": "P1M",
-                "amount": "0.00",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
                 "feeType": "EVENT",
-                "name": "Direct Entry Return Fee",
+                "name": "Coin Handling Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": null,
+                "additionalInfo": "Handling of a coin deposit or withdrawal - $5 per every $100.",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
-                "amount": "2.50",
-                "balanceRate": null,
-                "currency": "AUD",
-                "discounts": [],
-                "transactionRate": null
-            },
-            {
-                "feeType": "EVENT",
-                "name": "Direct Debit Stop Request",
-                "accrualFrequency": null,
-                "accruedRate": null,
-                "additionalInfo": null,
-                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
-                "additionalValue": null,
-                "amount": "9.00",
+                "amount": "5.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
@@ -229,13 +177,83 @@
             },
             {
                 "feeType": "EVENT",
-                "name": "Coin Handling Fee",
+                "name": "Direct Debit Dishonour Fee",
                 "accrualFrequency": null,
                 "accruedRate": null,
-                "additionalInfo": "Handling of a coin deposit or withdrawal - $5 per every $100.",
+                "additionalInfo": "",
                 "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
                 "additionalValue": null,
-                "amount": "5.00",
+                "amount": "15.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Direct Debit Stop Request",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "9.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Direct Entry Return Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "2.50",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "EVENT",
+                "name": "Statement Request",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "Fee charged $2 per month applies.",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": null,
+                "amount": "2.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "PERIODIC",
+                "name": "Account Keeping Fees",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1M",
+                "amount": "0.00",
+                "balanceRate": null,
+                "currency": "AUD",
+                "discounts": [],
+                "transactionRate": null
+            },
+            {
+                "feeType": "PERIODIC",
+                "name": "Inactive Membership Fee",
+                "accrualFrequency": null,
+                "accruedRate": null,
+                "additionalInfo": "",
+                "additionalInfoUri": "https://www.bankfirst.com.au/-/media/bankfirst/pdfs/termsandconditions/tc_part_b.pdf?la=en&hash=172D55D317D95FDB13F24CDFDE6D3B6B2E7C7F37",
+                "additionalValue": "P1Y",
+                "amount": "30.00",
                 "balanceRate": null,
                 "currency": "AUD",
                 "discounts": [],
